@@ -15,10 +15,11 @@
     "test:coverage": "vitest --coverage",
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --ext .ts,.tsx",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
-    "csv-parse": "^6.2.1",
+    "csv-parse": "^7.0.3",
     "react": "^19.2.4",
     "react-dom": "^19.2.6"
   },
@@ -40,10 +41,10 @@
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^16.5.0",
     "jsdom": "^27.4.0",
-    "prettier": "^3.8.1",
+    "prettier": "^3.8.3",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.58.1",
     "vite": "^7.3.2",
-    "vitest": "^3.2.4"
+    "vitest": "^5.0.5"
   }
 }
